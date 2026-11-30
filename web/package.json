@@ -30,7 +30,7 @@
     "react-query": "^3.39.3",
     "tailwind-merge": "^2.2.1",
     "tailwindcss-animate": "^1.0.7",
-    "undici": "^5.0.0",
+    "undici": "^6.29.1",
     "zod": "^3.22.4"
   },
   "devDependencies": {
